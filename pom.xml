@@ -155,21 +155,21 @@
         </plugin>
 
         <plugin>
-          <groupId>org.codehaus.mojo</groupId>
-          <artifactId>findbugs-maven-plugin</artifactId>
-          <version>2.3.3</version>
+          <groupId>com.github.spotbugs</groupId>
+          <artifactId>spotbugs-maven-plugin</artifactId>
+          <version>4.8.1</version>
         </plugin>
 
         <plugin>
           <groupId>org.codehaus.mojo</groupId>
           <artifactId>taglist-maven-plugin</artifactId>
-          <version>2.4</version>
+          <version>3.0.0</version>
         </plugin>
 
         <plugin>
-          <groupId>org.mortbay.jetty</groupId>
+          <groupId>org.eclipse.jetty</groupId>
           <artifactId>jetty-maven-plugin</artifactId>
-          <version>8.0.0.M1</version>
+          <version>11.0.18</version>
         </plugin>
       </plugins>
     </pluginManagement>
@@ -193,7 +193,7 @@
         <scope>provided</scope>
       </dependency>
 
-      <!-- JUnit - Modern version compatible with Java 8+ -->
+      <!-- JUnit - Latest version compatible with Java 8-21 -->
       <dependency>
         <groupId>junit</groupId>
         <artifactId>junit</artifactId>

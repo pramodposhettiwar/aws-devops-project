@@ -1,6 +1,8 @@
+# Build arguments
 ARG JAVA_VERSION=21
-ARG TOMCAT_VERSION=9
+ARG TOMCAT_VERSION=10
 
+# Stage 1: Build
 FROM maven:3.9.6-eclipse-temurin-${JAVA_VERSION} AS builder
 WORKDIR /workspace
 
@@ -19,6 +21,9 @@ RUN mvn -B clean package \
     -Dmaven.compiler.release=${JAVA_VERSION} \
     --batch-mode
 
+# Stage 2: Runtime
+ARG JAVA_VERSION
+ARG TOMCAT_VERSION
 FROM tomcat:${TOMCAT_VERSION}-jdk${JAVA_VERSION}-temurin AS runtime
 
 RUN set -e && \
