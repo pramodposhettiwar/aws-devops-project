@@ -1,0 +1,60 @@
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar
+*.tar.gz
+
+# Maven
+/target/
+/build/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.classpath
+*.project
+.settings/
+bin/
+
+# Gradle
+.gradle/
+build/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Testing
+coverage/
+.coverage
+.pytest_cache/
+test-results/
+
+# Docker
+docker-compose.override.yml
+
+# Kubernetes
+kube-config
+
+# Misc
+.env
+.env.local
+.env.*.local
+*.log
+*.pid
